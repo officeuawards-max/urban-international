@@ -29,3 +29,11 @@ npm run dev
 - `src/Packages.jsx` и `src/packages.css` — условия пакетов и их анимация.
 - `src/useSectionMotion.js` — анимации разделов.
 - `public/media/` — фотографии, шрифты и GIF регионов.
+
+## Анимации регионов
+
+Готовые GIF уже входят в сайт. Для повторной генерации из `public/media/regions.webp` установите `npm install --no-save --package-lock=false sharp@0.35.5` и выполните `node scripts/region-loops.cjs`. Скрипт перезапишет шесть файлов `living-*.gif`.
+
+## Загрузка для размещения на сервере
+
+[Готовая сборка и инструкция для IT](https://github.com/officeuawards-max/urban-international/releases/latest) доступны в разделе Releases. Для загрузки на сервер достаточно содержимого папки `site` из архива.
